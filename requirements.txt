@@ -1,0 +1,16 @@
+
+numpy
+tensorflow
+keras
+transformers
+pathlib
+textwrap
+google-generativeai
+IPython
+
+
+
+
+
+
+
